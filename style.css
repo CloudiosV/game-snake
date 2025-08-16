@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+#main #title {
+    font-size: 60px;
+}
+
+#name-player {
+    margin-top: 300px;
+    background-color: #efefef;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#main #play {
+    margin-top: 20px;
+    font-size: 30px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+}
+
+#main #setting, #leaderboard {
+    margin-top: 50px;
+    font-size: 30px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+}
+
+#main button:hover {
+    background-color: #f9f9f9;
+}
+
+#main button:active {
+    background-color: #efefef;
+}
+
+#container {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#container #settingbox {
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#settingbox button {
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+#container button:hover {
+    background-color: #f9f9f9;
+}
+
+#container button:active {
+    background-color: #efefef;
+}
+
+#game {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#game-over {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#game-over #box {
+    background-color: #ffffff;
+    padding: 30px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+}
+
+#func button {
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+#func button:hover {
+    background-color: #f9f9f9;
+}
+
+#func button:active {
+    background-color: #efefef;
+}
+
+#main.active {
+    filter: brightness(50%);
+    pointer-events: none;
+    user-select: none;
+}
+
+.selected {
+    border: 1px solid black !important;
+}
+
+#leader-container {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#leader-container #list {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+#list button {
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+#list button:hover {
+    background-color: #f9f9f9;
+}
+
+#list button:active {
+    background-color: #efefef;
+}
+
+
+

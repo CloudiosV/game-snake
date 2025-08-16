@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main">
+        <h1 id="title">Snake</h1>
+        <input type="text" id="name-player" placeholder="Type Your Name">
+        <button id="play" onclick="play()">Play</button>
+        <button id="setting" onclick="setting()">Settings</button>
+        <button id="leaderboard" onclick="leaderboard()">Leaderboard</button>
+    </div>
+
+    <div id="container">
+        <div id="settingbox">
+            <h1>Setting</h1>
+
+            <h2 style="margin-top: 10px; margin-bottom: 10px;">Speed</h2>
+            <div id="speed">
+                <button class="spd " onclick="slow()">Slow</button>
+                <button class="spd selected" onclick="normal()">Normal</button>
+                <button class="spd " onclick="fast()">Fast</button>
+            </div>
+
+            <h2 style="margin-top: 10px; margin-bottom: 10px;">Snake Color</h2>
+            <div id="snake-color">
+                <button class="snk " onclick="redsnake()">Red</button>
+                <button class="snk " onclick="bluesnake()">Blue</button>
+                <button class="snk selected" onclick="limesnake()">Lime</button>
+                <button class="snk " onclick="purplesnake()">Purple</button>
+                <button class="snk " onclick="pinksnake()">Pink</button>
+            </div>
+
+            <h2 style="margin-top: 10px; margin-bottom: 10px;">Food Color</h2>
+            <div id="food-color" style="margin-bottom: 20px;">
+                <button class="fd selected" onclick="redfood()">Red</button>
+                <button class="fd" onclick="bluefood()">Blue</button>
+                <button class="fd" onclick="limefood()">Lime</button>
+                <button class="fd" onclick="purplefood()">Purple</button>
+                <button class="fd" onclick="pinkfood()">Pink</button>
+            </div>
+
+            <button onclick="closeSetting()" style="margin-top: 20px; margin-bottom: 15px;">Close</button>
+        </div>
+    </div>
+
+    <div id="game">
+        <h1 id="highest-scores">Highest Scores : 0</h1>
+        <h1 id="scores"></h1>
+        <canvas id="board"></canvas>
+    </div>
+
+    <div id="game-over">
+        <div id="box">
+            <h1 style="margin-bottom: 10px;">Game Over</h1>
+            <div id="func">
+                <button onclick="exit()">Exit</button>
+                <button onclick="retry()">Retry</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="leader-container">
+        <div id="list">
+            <h1 style="margin-bottom: 10px;">leaderboard</h1>
+            <div id="name-list" style="margin-bottom: 10px;">
+                
+            </div>
+            <button onclick="closeLeaderboard()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
